@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi, I'm Mohammed Salman
 
-<!--
-**salluu26/salluu26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack engineer in Mangalore building ERP, POS and SaaS apps that businesses use every day.
 
-Here are some ideas to get you started:
+**Stack:** React · Next.js · TypeScript · Node.js · Express · PostgreSQL · Prisma · Supabase · Docker · AWS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Things I've built
+
+Most of this is client work, so the code is private.
+
+- **EH Foods ERP:** ERP and POS for a food manufacturer, with offline billing, batch and expiry tracking and GST invoicing
+- **KAF POS:** billing and inventory running daily across two retail stores
+- **Pearl Calendar:** property management for a five-apartment rental building, with Airbnb/Booking.com iCal sync
+- **MARKIT TnB:** customer, delivery and store apps for a try-and-buy e-commerce startup, in pilot with 30+ local stores
+
+Open to full-time full-stack roles. Find me on [LinkedIn](https://www.linkedin.com/in/mohammedsalman26/).
